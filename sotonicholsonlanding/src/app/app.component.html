@@ -1,0 +1,70 @@
+<main class="page-shell">
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="hero-header">
+        <img
+          class="brand-logo"
+          src="SNS-no-background.png"
+          alt="Soto Nicholson Solutions logo"
+        >
+      </div>
+
+      <p class="lead">
+        Professional, dependable IT support for small businesses and individuals who
+        need practical help without the overhead of a full-time team.
+      </p>
+      <div class="hero-actions">
+        <a class="button button-primary" href="mailto:hello@sotonicholsonsolutions.com">
+          Start a conversation
+        </a>
+        <a class="button button-secondary" href="#services">
+          View services
+        </a>
+      </div>
+    </div>
+
+    <aside class="hero-card" aria-label="Quick overview">
+      <p class="card-label">Why clients choose us</p>
+      <p class="card-value">Modern IT support with a calm, practical approach.</p>
+      <div class="card-divider"></div>
+      <p class="card-note">
+        From troubleshooting and setup to small business web work and ongoing support,
+        we focus on solutions that are efficient, understandable, and easy to maintain.
+      </p>
+    </aside>
+  </section>
+
+  <section class="info-grid" id="services">
+    <article class="panel">
+      <p class="section-label">Services</p>
+      <h2>Flexible freelance IT work built around real needs.</h2>
+      <ul class="service-list">
+        @for (service of services; track service) {
+          <li>{{ service }}</li>
+        }
+      </ul>
+    </article>
+
+    <article class="panel">
+      <p class="section-label">How we work</p>
+      <h2>Simple process, straightforward communication.</h2>
+      <ol class="workflow-list">
+        @for (step of workflow; track step) {
+          <li>{{ step }}</li>
+        }
+      </ol>
+    </article>
+  </section>
+
+  <section class="closing-panel">
+    <div>
+      <p class="section-label">About the business</p>
+      <h2>Technology help that feels approachable and professional.</h2>
+    </div>
+    <p class="closing-copy">
+      Soto Nicholson Solutions provides freelance IT support with a focus on responsiveness,
+      clarity, and practical results. Whether you need a one-time fix or a trusted partner
+      for ongoing technical help, we’re here to make technology easier to manage.
+    </p>
+  </section>
+</main>

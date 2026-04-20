@@ -1,0 +1,24 @@
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: "Avenir Next", "Segoe UI", "Helvetica Neue", Helvetica, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(115, 199, 243, 0.26), transparent 26%),
+    radial-gradient(circle at top right, rgba(35, 52, 84, 0.1), transparent 24%),
+    linear-gradient(180deg, #f3f8fd 0%, #edf5fb 52%, #f8fbfe 100%);
+  color: #182843;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+a {
+  color: inherit;
+}
